@@ -1,4 +1,4 @@
-# 🐚 UVash - Unix Shell Implementation
+# UVash - Unix Shell Implementation
 
 ## Descripción general
 **UVash** es un intérprete de comandos interactivo desarrollado en C. Este proyecto emula el comportamiento de shells tradicionales de Unix (como `bash` o `sh`), proporcionando una interfaz para la ejecución de comandos del sistema, gestión de procesos y redirección de entrada/salida.
